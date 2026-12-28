@@ -12,10 +12,10 @@ spec:
   ingressClassName: nginx
   tls:
   - hosts:
-    - megaproject.aakashdeep.online
+    - bankapp.aakashdeep.online
     secretName: bankapp-tls-secret  # Cert-Manager will manage this
   rules:
-  - host: megaproject.aakashdeep.online
+  - host: bankapp.aakashdeep.online
     http:
       paths:
       - path: /
